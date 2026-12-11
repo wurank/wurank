@@ -13,7 +13,6 @@
 - 博客：[blog.wurank.top](https://blog.wurank.top)
 - 主页：[wurank.top](https://wurank.top)
 - 知乎：[zhihu.com/people/wurank](https://www.zhihu.com/people/wurank)
-- 掘金：[juejin.cn/user/wurank](https://juejin.cn/user/4038970286804443)
 
 ---
 
