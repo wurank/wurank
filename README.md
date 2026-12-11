@@ -19,6 +19,10 @@
 
 ## 最新文章
 
-- [不是先找到自己，才活出人生](https://blog.wurank.top/posts/not-finding-self-first/)
-- [我们以为自己在思考,可能只是在接收自动生成的想法](https://blog.wurank.top/posts/thinking-or-receiving-thoughts/)
-- [不要把 NPC 做成"有性格的木偶"](https://blog.wurank.top/posts/npc-character-design/)
+<!-- LATEST:START -->
+- [代码在那里，不代表功能存在](https://blog.wurank.top/posts/2026-08-31-code-exists-not-function/)
+- [我的写作系统：我保留了什么，拒绝了什么](https://blog.wurank.top/posts/2026-08-31-my-writing-system/)
+- [我给自己的系统安排了一场必赢的考试](https://blog.wurank.top/posts/2026-08-31-rigged-exam/)
+- [一个系统该留下什么，删掉什么](https://blog.wurank.top/posts/2026-08-31-system-disposition/)
+- [自由是可以选择在意](https://blog.wurank.top/posts/2026-04-23-freedom-to-care/)
+<!-- LATEST:END -->
